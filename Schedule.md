@@ -10,6 +10,8 @@ _(Subject to change)_
         * Check your [installations](https://github.com/ndm736/ME433_2026/wiki/Installations) 
         * Build [HW2 - Blink](https://github.com/ndm736/ME433_2026/wiki/HW2) 
 
+DON'T TRUST ANYTHING BELOW HERE
+
 2. **Tuesday 4/7/2026** 
     - **Due:**
         * [HW2 - Blink](https://github.com/ndm736/ME433_2026/wiki/HW2) 
