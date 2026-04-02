@@ -8,8 +8,8 @@ _(Subject to change)_
         * Join the ME433.Kitchen repo and [HW1 - enter your recipe](https://github.com/ndm736/ME433_2026/wiki/HW1) 
     - **Assignment:**
         * Check your [installations](https://github.com/ndm736/ME433_2026/wiki/Installations) 
-        * Control an [installations](https://github.com/ndm736/ME433_2026/wiki/RCServo) 
-        * Program with [installations](https://github.com/ndm736/ME433_2026/wiki/CircuitPython) 
+        * Control an [RC Servo](https://github.com/ndm736/ME433_2026/wiki/RCServo) 
+        * Program with [Circuit Python](https://github.com/ndm736/ME433_2026/wiki/CircuitPython) 
         * Build [HW2 - Blink](https://github.com/ndm736/ME433_2026/wiki/HW2) 
 
 DON'T TRUST ANYTHING BELOW HERE
