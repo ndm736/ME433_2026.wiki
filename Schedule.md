@@ -10,7 +10,7 @@ _(Subject to change)_
         * Check your [installations](https://github.com/ndm736/ME433_2026/wiki/Installations) 
         * Control an [RC Servo](https://github.com/ndm736/ME433_2026/wiki/RCServo) 
         * Program with [Circuit Python](https://github.com/ndm736/ME433_2026/wiki/CircuitPython) 
-        * Build [HW2 - Blink](https://github.com/ndm736/ME433_2026/wiki/HW2) 
+        * Build [HW2 - Servo](https://github.com/ndm736/ME433_2026/wiki/HW2) 
 
 DON'T TRUST ANYTHING BELOW HERE
 
