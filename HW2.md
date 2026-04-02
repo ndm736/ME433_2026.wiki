@@ -1,3 +1,5 @@
+*Edit: use the small blue RC servo motor for this assignment (on the cart in the mechatronics lab) since it uses less current
+
 Setup your Raspberry Pi Pico 2 or 2W in a breadboard, with 3.3V and ground in all of the rails. Place a button from the RUN pin to GND (this is the reset button). To put the board in bootloader mode, press and hold the RUN button, press and hold the BOOT button, let go of the RUN button, then let go of the BOOT button. The board will appear as a thumb drive. Build a red LED circuit from 3.3V to GND to act as a power indicator.
 
 Here is the pinout of the board: [Pico 2 pinout](https://www.raspberrypi.com/documentation/microcontrollers/images/pico2w-pinout.svg)
