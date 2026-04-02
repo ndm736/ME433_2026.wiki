@@ -1,0 +1,12 @@
+### RC Servos
+An RC Servo is a motor with built in position control, created for remote control cars, boats, and planes. The output shaft is a spline, and the baggie comes with a variety of horns that fit onto the spline. The horns have tiny holes to attach to pushrods. The horns are usually made of a type of plastic that does not dissolve in oil or gasoline, which makes them particularly hard to glue to.  
+
+An RC Servo had three wires. The Brown wire is GND, the Red wire is supply voltage, and the Orange wire is a PWM signal. The supply voltage is usually rated from 4.8V to 6V. For this example, use 5V from VUSB. Use the long-on-both-sides header pins to make a plug connection with your breadboard.  
+
+The RC Servo performs a "stiff" position PID. It has a high gear ratio, and is only mildly backdriveable. The gains cannot be tuned, and you cannot read back the position of the motor. When using an RC Servo, you usually set the desired position, and hope that it gets there, and over-spec the motor so that it has way more torque than the application requires. This is usually fine for car-style steering or plane ailerons, but performs poorly for walking robot joints (too stiff!).  
+
+Servos come in different standard [sizes](https://www.servocity.com/servos/). We will use a generic "Standard" servo from [Amazon](https://www.amazon.com/4-Pack-MG996R-Torque-Digital-Helicopter/dp/B07MFK266B). This servo can easily draw more current than your USB power can provide, so you may see your Pico flicker on and off when it tries to command a position, later we'll switch to battery power to make it more reliable.  
+
+A desired position is set with PWM, but not a 0-100% range. Servo PWM ise 50Hz, with a minimum duty cycle corresponding to a 0.5mS pulse and a maximum duty cycle of 2.5mS. 50Hz is 20mS, so the duty cycle can range from 2.5% to 12.5%. Internally, the Servo uses a potentiometer to measure the output angle of the motor, so the Servo can only rotate 180 degrees. There is often a mechanical stop preventing the motor from rotating outside the range of 0 to 180 degrees.  
+
+Every brand of servo uses a slightly different range of pulses to set the angle. If you don't know the exact range (we don't, this servo does not come with a datasheet) start with a conservative 5% to 10% duty cycle, and then bump the values out to hit the 0-180 degree range.  
