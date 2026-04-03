@@ -8,6 +8,8 @@ Use the Raspberry Pi Pico VSCode extension to make a "New C/C++ Project". Place 
 
 Use the sample code to test the board. Remember to edit CMakeLists.txt to get access to the libraries you need, like hardware_pwm.   
 
+[Here](https://github.com/ndm736/ME433_2026/blob/main/pico_sample_code/pico_pwm_adc.c) is some sample code for the Pico in C.
+
 Add a function to set the angle of the RC Servo using PWM. Call the function to slowly sweep the servo back a forth.  
 
 Do it again, but this time is CircuitPython. After it works, copy code.py into your HW2 folder. 
