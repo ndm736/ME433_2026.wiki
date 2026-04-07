@@ -12,8 +12,6 @@ _(Subject to change)_
         * Program with [Circuit Python](https://github.com/ndm736/ME433_2026/wiki/CircuitPython) 
         * Build [HW2 - Servo](https://github.com/ndm736/ME433_2026/wiki/HW2) 
 
-DON'T TRUST ANYTHING BELOW HERE
-
 2. **Tuesday 4/7/2026** 
     - **Due:**
         * [HW2 - Servo](https://github.com/ndm736/ME433_2026/wiki/HW2) 
@@ -25,6 +23,8 @@ DON'T TRUST ANYTHING BELOW HERE
         * [HW3 - I2C IO Expander](https://github.com/ndm736/ME433_2026/wiki/HW3) 
     - **Assignment:**
         * [HW4 - I2C OLED Display](https://github.com/ndm736/ME433_2026/wiki/HW4) 
+
+DON'T TRUST ANYTHING BELOW HERE
 
 4. **Tuesday 4/14/2026**
     - **Due:**
