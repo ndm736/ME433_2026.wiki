@@ -16,19 +16,19 @@ DON'T TRUST ANYTHING BELOW HERE
 
 2. **Tuesday 4/7/2026** 
     - **Due:**
-        * [HW2 - Blink](https://github.com/ndm736/ME433_2026/wiki/HW2) 
+        * [HW2 - Servo](https://github.com/ndm736/ME433_2026/wiki/HW2) 
     - **Assignment:**
-        * [HW3 - CDC, IO, ADC](https://github.com/ndm736/ME433_2026/wiki/HW3) 
+        * [HW3 - I2C IO Expander](https://github.com/ndm736/ME433_2026/wiki/HW3) 
 
 3. **Thursday 4/9/2026** 
     - **Due:**
-        * [HW3 - CDC, IO, ADC](https://github.com/ndm736/ME433_2026/wiki/HW3) 
+        * [HW3 - I2C IO Expander](https://github.com/ndm736/ME433_2026/wiki/HW3) 
     - **Assignment:**
-        * [HW4 - SPI DAC MCP4912](https://github.com/ndm736/ME433_2026/wiki/HW4) 
+        * [HW4 - I2C OLED Display](https://github.com/ndm736/ME433_2026/wiki/HW4) 
 
 4. **Tuesday 4/14/2026**
     - **Due:**
-        * [HW4 - SPI DAC MCP4912](https://github.com/ndm736/ME433_2026/wiki/HW4) 
+        * [HW4 - I2C OLED Display](https://github.com/ndm736/ME433_2026/wiki/HW4) 
     - **Assignment:**
         * [HW5 - SPI RAM 23K256](https://github.com/ndm736/ME433_2026/wiki/HW5) 
 
@@ -36,7 +36,7 @@ DON'T TRUST ANYTHING BELOW HERE
     - **Due:**
         * [HW5 - SPI RAM 23K256](https://github.com/ndm736/ME433_2026/wiki/HW5) 
     - **Assignment:**
-        * [HW6 - I2C IO Expander](https://github.com/ndm736/ME433_2026/wiki/HW6)
+        * [HW6 - SPI DAC MCP4912](https://github.com/ndm736/ME433_2026/wiki/HW6)
 
 6. **Tuesday 4/21/2026**
     - **Due:**
