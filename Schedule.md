@@ -28,31 +28,31 @@ _(Subject to change)_
     - **Due:**
         * [HW4 - I2C OLED Display](https://github.com/ndm736/ME433_2026/wiki/HW4) 
     - **Assignment:**
-        * [HW5 - SPI RAM 23K256](https://github.com/ndm736/ME433_2026/wiki/HW5) 
+        * [HW5 - I2C IMU](https://github.com/ndm736/ME433_2026/wiki/HW5) 
 
 5. **Thursday 4/16/2026** 
     - **Due:**
-        * [HW5 - SPI RAM 23K256](https://github.com/ndm736/ME433_2026/wiki/HW5) 
+        * [HW5 - I2C IMU](https://github.com/ndm736/ME433_2026/wiki/HW5) 
     - **Assignment:**
-        * [HW6 - SPI DAC MCP4912](https://github.com/ndm736/ME433_2026/wiki/HW6)
+        * [HW6 - USB](https://github.com/ndm736/ME433_2026/wiki/HW6)
 
 DON'T TRUST ANYTHING BELOW HERE
 
 6. **Tuesday 4/21/2026**
     - **Due:**
-        * [HW6 - I2C IO Expander](https://github.com/ndm736/ME433_2026/wiki/HW6) 
+        * [HW6 - USB](https://github.com/ndm736/ME433_2026/wiki/HW6) 
     - **Assignment:**
-        * [HW7 - I2C OLED Display](https://github.com/ndm736/ME433_2026/wiki/HW7) 
+        * [HW7 - SPI DAC MCP4912](https://github.com/ndm736/ME433_2026/wiki/HW7) 
 
 7. **Thursday 4/23/2026** 
     - **Due:**
-        * [HW7 - I2C OLED Display](https://github.com/ndm736/ME433_2026/wiki/HW7) 
+        * [HW7 - SPI DAC MCP4912](https://github.com/ndm736/ME433_2026/wiki/HW7) 
     - **Assignment:**
-        * [HW8 - PWM, Servo and Addressable LED](https://github.com/ndm736/ME433_2026/wiki/HW8) 
+        * [HW8 - SPI RAM 23K256](https://github.com/ndm736/ME433_2026/wiki/HW8) 
 
 8. **Tuesday 4/28/2026**
     - **Due:**
-        * [HW8 - PWM, Servo and Addressable LED](https://github.com/ndm736/ME433_2026/wiki/HW8) 
+        * [HW8 - SPI RAM 23K256](https://github.com/ndm736/ME433_2026/wiki/HW8) 
     - **Assignment:**
         * [HW9 - Multicore](https://github.com/ndm736/ME433_2026/wiki/HW9) 
 
@@ -78,11 +78,11 @@ DON'T TRUST ANYTHING BELOW HERE
     - **Due:**
         * [HW12 - Camera](https://github.com/ndm736/ME433_2026/wiki/HW12)
     - **Assignment:**
-        * [HW13 - I2C IMU](https://github.com/ndm736/ME433_2026/wiki/HW13)
+        * [HW13 - SPI RAM 23K256](https://github.com/ndm736/ME433_2026/wiki/HW13)
 
 13. **Thursday 5/14/2026** 
     - **Due:**
-        * [HW13 - I2C IMU](https://github.com/ndm736/ME433_2026/wiki/HW13)
+        * [HW13 - SPI RAM 23K256](https://github.com/ndm736/ME433_2026/wiki/HW13)
     - **Assignment:**
         * [HW14 - Robot CAD](https://github.com/ndm736/ME433_2026/wiki/HW14)
 
