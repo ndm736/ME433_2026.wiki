@@ -24,8 +24,6 @@ _(Subject to change)_
     - **Assignment:**
         * [HW4 - I2C OLED Display](https://github.com/ndm736/ME433_2026/wiki/HW4) 
 
-DON'T TRUST ANYTHING BELOW HERE
-
 4. **Tuesday 4/14/2026**
     - **Due:**
         * [HW4 - I2C OLED Display](https://github.com/ndm736/ME433_2026/wiki/HW4) 
@@ -37,6 +35,8 @@ DON'T TRUST ANYTHING BELOW HERE
         * [HW5 - SPI RAM 23K256](https://github.com/ndm736/ME433_2026/wiki/HW5) 
     - **Assignment:**
         * [HW6 - SPI DAC MCP4912](https://github.com/ndm736/ME433_2026/wiki/HW6)
+
+DON'T TRUST ANYTHING BELOW HERE
 
 6. **Tuesday 4/21/2026**
     - **Due:**
