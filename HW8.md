@@ -22,15 +22,37 @@ To set the mode, send the instruction 0b00000001, followed by 0b00000000 for byt
 
 The data you put into RAM doesn't have any structure, just bytes. But you might want to put a float in there, which is a 32bit, or 4byte type. To store a float into RAM, you must identify each byte, send, and reassemble when it is read back out.  
 
+## Direct Memory Access, DMA
+
+DMA is the ability to move memory around inside the chip without CPU intervention, after initialization. DMA functions in the SDK are [here](https://www.raspberrypi.com/documentation/pico-sdk/hardware.html#group_hardware_dma).  
+
+A simple example of moving data from one place to another is [here](https://github.com/raspberrypi/pico-examples/blob/master/dma/hello_dma/hello_dma.c).  
+
+A more complicated example, using a loopback UART test, is [here](https://github.com/raspberrypi/pico-examples/blob/master/pio/uart_dma/uart_dma.c).  
+
+An even more complicated example, where one Core of the chip is used to make a voltage, and the other Core and DMA reads the voltage back in with DMA, is [here](https://github.com/raspberrypi/pico-examples/blob/master/adc/dma_capture/dma_capture.c).  
+
+The most relevant to us is [this example](https://github.com/raspberrypi/pico-examples/blob/master/spi/spi_dma/spi_dma.c), where SPI data is sent out and read back in.  
+
 ## Assignment 
 
-During initialization, in a loop, load 1000 floats into external RAM, representing a single cycle of a sine wave from 0V to 3.3V.
+During initialization, in a loop, calculate 1000 floats representing a single cycle of a sine wave from 0V to 3.3V. Use your bitshifting math from HW7 to turn these values into an unsigned 16 bit number, and save it into the SPI RAM chip.  
 
-In the infinite while loop, read one float from external RAM, write the value to the DAC from [HW7](https://github.com/ndm736/ME433_2026/wiki/HW7), and delay one millisecond, to create a 1Hz sine wave output.
+Temporarily, in the infinite while loop, read two bytes back from RAM at a time and apply them to the SPI DAC, with a 1mS delay, and verify that you have made a 1Hz sine wave on the output of the DAC.  
+
+Comment out the code in the infinite while loop and replace with tight_loop_contents().  
+
+Initialize DMA so that you can read out the data from the RAM chip and write it directly to the DAC with no CPU effort, resulting in the same 1Hz sine wave.  
+
+The DMA chain looks like: 1kHz interrupt -> DMA read -> DMA write.  
+
+Change the interrupt to 10kHz, 100kHz, and 1MHz, and verify that the DAC can keep up.  
 
 Take a screenshot of the output, push the code into your repo in a folder called HW8, and submit the link to your repo and the screenshot to Canvas.  
 
-## Hint 1
+## Old RAM chip hints
+
+### Hint 1
 
 In C, you cannot use bitshifting on a float, so how do you break it into four chars? One way is to double cast the memory with a Union. This means that for one memory address, the bits that are there can be interpreted two different ways:
 
@@ -52,7 +74,7 @@ You find the leftmost 8bits with:
 (num.i>>24)&0xFF
 ```
 
-## Hint 2
+### Hint 2
 
 In addition to initializing the SPI peripheral and pins, now you need to initialize the chip. Write a function to do that, like:
 
