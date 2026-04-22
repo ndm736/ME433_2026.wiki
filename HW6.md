@@ -51,3 +51,27 @@ Your will probably also need to add the gpio library to the project:
 ```
 
 Record a short video demo, and post your code in a folder called HW6 in your repo.
+
+Edit:
+
+It looks like Windows is a little more picky than Mac with the mouse example code.
+
+In usb_descriptors.h, there is an enum:
+
+enum
+{
+REPORT_ID_KEYBOARD = 1,
+REPORT_ID_MOUSE,
+REPORT_ID_CONSUMER_CONTROL,
+REPORT_ID_GAMEPAD,
+REPORT_ID_COUNT
+};
+If you are using Windows, change it to
+enum
+{
+REPORT_ID_MOUSE = 1,
+REPORT_ID_KEYBOARD ,
+REPORT_ID_CONSUMER_CONTROL,
+REPORT_ID_GAMEPAD,
+REPORT_ID_COUNT
+};
