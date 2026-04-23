@@ -46,13 +46,13 @@ _(Subject to change)_
     - **Due:**
         * [HW7 - SPI DAC MCP4912](https://github.com/ndm736/ME433_2026/wiki/HW7) 
     - **Assignment:**
-        * [HW8 - SPI RAM 23K256 and DMA](https://github.com/ndm736/ME433_2026/wiki/HW8) 
+        * [HW8 - SPI RAM 23K256 and DAC](https://github.com/ndm736/ME433_2026/wiki/HW8) 
 
 DON'T TRUST ANYTHING BELOW HERE
 
 8. **Tuesday 4/28/2026**
     - **Due:**
-        * [HW8 - SPI RAM 23K256 and DMA](https://github.com/ndm736/ME433_2026/wiki/HW8) 
+        * [HW8 - SPI RAM 23K256 and DAC](https://github.com/ndm736/ME433_2026/wiki/HW8) 
     - **Assignment:**
         * [HW9 - Multicore](https://github.com/ndm736/ME433_2026/wiki/HW9) 
 
