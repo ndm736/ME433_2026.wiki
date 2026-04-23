@@ -1,4 +1,4 @@
-Let's play with SPI some more. You may need some of the SPI code from [HW7](https://github.com/ndm736/ME433_2026/wiki/HW7).
+Let's play with SPI some more. You will need some of the SPI code from [HW7](https://github.com/ndm736/ME433_2026/wiki/HW7).
 
 ## How to write to external RAM
 
