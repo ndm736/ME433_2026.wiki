@@ -34,25 +34,30 @@ An even more complicated example, where one Core of the chip is used to make a v
 
 The most relevant to us is [this example](https://github.com/raspberrypi/pico-examples/blob/master/spi/spi_dma/spi_dma.c), where SPI data is sent out and read back in.  
 
+**Never mind, the CS pin isn't handled by the SPI peripheral directly, do you still need to use the select and deselect functions, which defeats the purpose of using DMA.**
+
 ## Assignment 
 
-During initialization, in a loop, calculate 1000 floats representing a single cycle of a sine wave from 0V to 3.3V. Use your bitshifting math from HW7 to turn these values into an unsigned 16 bit number, and save it into the SPI RAM chip.  
+During initialization, in a loop, calculate 1000 floats representing a single cycle of a sine wave from 0V to 3.3V. Use your bitshifting math from HW7 to turn these values into an unsigned 16 bit number required by the DAC, and save it into the SPI RAM chip.  
 
-Temporarily, in the infinite while loop, read two bytes back from RAM at a time and apply them to the SPI DAC, with a 1mS delay, and verify that you have made a 1Hz sine wave on the output of the DAC.  
+In the infinite while loop, read two bytes back from RAM at a time and apply them directly to the SPI DAC, with a 1mS delay, and verify that you have made a 1Hz sine wave on the output of the DAC.  
 
-Comment out the code in the infinite while loop and replace with tight_loop_contents().  
+Take a photo of the oscilloscope output that shows you have made a 1Hz sine wave, upload to Canvas, and push your code to your repo.
 
-Initialize DMA so that you can read out the data from the RAM chip and write it directly to the DAC with no CPU effort, resulting in the same 1Hz sine wave.  
 
-The DMA chain looks like: 1kHz interrupt -> DMA read -> DMA write.  
-
-Change the interrupt to 10kHz, 100kHz, and 1MHz, and verify that the DAC can keep up.  
-
-Take a screenshot of the output, push the code into your repo in a folder called HW8, and submit the link to your repo and the screenshot to Canvas.  
-
-## Old RAM chip hints
+## RAM chip hints
 
 ### Hint 1
+
+In addition to initializing the SPI peripheral and pins, now you need to initialize the chip. Write a function to do that, like:
+
+```c
+void spi_ram_init();
+```
+
+Then write functions for writing and reading, using sequential mode. The input and output could be a float, or an array containing the bytes that make up the float, or an array of floats. There's lots of ways to break this assignment up, tackle it one byte at a time.
+
+### Hint 2, for storing data like floats
 
 In C, you cannot use bitshifting on a float, so how do you break it into four chars? One way is to double cast the memory with a Union. This means that for one memory address, the bits that are there can be interpreted two different ways:
 
@@ -73,13 +78,3 @@ You find the leftmost 8bits with:
 ```c
 (num.i>>24)&0xFF
 ```
-
-### Hint 2
-
-In addition to initializing the SPI peripheral and pins, now you need to initialize the chip. Write a function to do that, like:
-
-```c
-void spi_ram_init();
-```
-
-Then write functions for writing and reading, using sequential mode. The input and output could be a float, or an array containing the bytes that make up the float, or an array of floats. There's lots of ways to break this assignment up, tackle it one byte at a time.
