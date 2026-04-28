@@ -12,7 +12,7 @@ The motor is highly geared, has mechanical end stops, and a potentiometer. It is
 
 The battery has a short circuit current of 3A.  
 
-The h-bridge has a maximum current of 2A.  
+The h-bridge has a maximum continuous current of 2A.  
 
 The current sensor updates in the low kHz.  
 
