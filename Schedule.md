@@ -51,6 +51,8 @@ _(Subject to change)_
 8. **Tuesday 4/28/2026**
     - **Due:**
         * [HW8 - SPI RAM 23K256 and DAC](https://github.com/ndm736/ME433_2026/wiki/HW8) 
+    - **Final Project Prep:**
+        * [Haptic Design](https://github.com/ndm736/ME433_2026/wiki/HapticDesign)
     - **Assignment:**
         * [HW9 - DSP](https://github.com/ndm736/ME433_2026/wiki/HW9) 
 
