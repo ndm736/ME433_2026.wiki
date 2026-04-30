@@ -60,13 +60,13 @@ _(Subject to change)_
     - **Due:**
         * [HW9 - DSP](https://github.com/ndm736/ME433_2026/wiki/HW9) 
     - **Assignment:**
-        * [HW10 - I2C Encoder](https://github.com/ndm736/ME433_2026/wiki/HW10) 
+        * [HW10 - Graphics in Python](https://github.com/ndm736/ME433_2026/wiki/HW10) 
 
 DON'T TRUST ANYTHING BELOW HERE
 
 10. **Tuesday 5/5/2026**
     - **Due:**
-        * [HW10 - I2C Encoder](https://github.com/ndm736/ME433_2026/wiki/HW10) 
+        * [HW10 - Graphics in Python](https://github.com/ndm736/ME433_2026/wiki/HW10) 
     - **Assignment:**
         * [HW11 - STM32](https://github.com/ndm736/ME433_2026/wiki/HW11) 
 
@@ -98,7 +98,7 @@ DON'T TRUST ANYTHING BELOW HERE
     - **Due:**
         * [HW15 - Servo Design](https://github.com/ndm736/ME433_2026/wiki/HW15) 
     - **Assignment:**
-        * [HW16 - Break](https://github.com/ndm736/ME433_2026/wiki/HW16) 
+        * [HW16 - I2C Encoder](https://github.com/ndm736/ME433_2026/wiki/HW16) 
 
 16. **Tuesday 5/26/2026** 
     - **Due:**
