@@ -62,23 +62,23 @@ _(Subject to change)_
     - **Assignment:**
         * [HW10 - Graphics in Python](https://github.com/ndm736/ME433_2026/wiki/HW10) 
 
-DON'T TRUST ANYTHING BELOW HERE
-
 10. **Tuesday 5/5/2026**
     - **Due:**
         * [HW10 - Graphics in Python](https://github.com/ndm736/ME433_2026/wiki/HW10) 
     - **Assignment:**
-        * [HW11 - STM32](https://github.com/ndm736/ME433_2026/wiki/HW11) 
+        * [HW11 - STM32 and UART](https://github.com/ndm736/ME433_2026/wiki/HW11) 
 
 11. **Thursday 5/7/2026**   
     - **Due:**
-        * [HW11 - STM32](https://github.com/ndm736/ME433_2026/wiki/HW11) 
+        * [HW11 - STM32 and UART](https://github.com/ndm736/ME433_2026/wiki/HW11) 
     - **Assignment:**
-        * [HW12 - UART and CAN](https://github.com/ndm736/ME433_2026/wiki/HW12)
+        * [HW12 - STM32 and CAN](https://github.com/ndm736/ME433_2026/wiki/HW12)
+
+DON'T TRUST ANYTHING BELOW HERE
 
 12. **Tuesday 5/12/2026**
     - **Due:**
-        * [HW12 - UART and CAN](https://github.com/ndm736/ME433_2026/wiki/HW12)
+        * [HW12 - STM32 and CAN](https://github.com/ndm736/ME433_2026/wiki/HW12)
     - **Assignment:**
         * [HW13 - PCB Design](https://github.com/ndm736/ME433_2026/wiki/HW13)
 
