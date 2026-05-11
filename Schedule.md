@@ -86,11 +86,11 @@ DON'T TRUST ANYTHING BELOW HERE
     - **Due:**
         * [HW13 - PCB Design](https://github.com/ndm736/ME433_2026/wiki/HW13)
     - **Assignment:**
-        * [HW14 - PCB Layout](https://github.com/ndm736/ME433_2026/wiki/HW14)
+        * [HW14 - CAD and rapid prototyping](https://github.com/ndm736/ME433_2026/wiki/HW14)
 
 14. **Tuesday 5/19/2026** 
     - **Due:**
-        * [HW14 - PCB Layout](https://github.com/ndm736/ME433_2026/wiki/HW14)
+        * [HW14 - CAD and rapid prototyping](https://github.com/ndm736/ME433_2026/wiki/HW14)
     - **Assignment:**
         * [HW15 - Servo Design](https://github.com/ndm736/ME433_2026/wiki/HW15) 
 
