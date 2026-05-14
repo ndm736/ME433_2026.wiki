@@ -74,8 +74,6 @@ _(Subject to change)_
     - **Assignment:**
         * [HW12 - STM32 and CAN](https://github.com/ndm736/ME433_2026/wiki/HW12)
 
-DON'T TRUST ANYTHING BELOW HERE
-
 12. **Tuesday 5/12/2026**
     - **Due:**
         * [HW12 - STM32 and CAN](https://github.com/ndm736/ME433_2026/wiki/HW12)
@@ -86,11 +84,13 @@ DON'T TRUST ANYTHING BELOW HERE
     - **Due:**
         * [HW13 - PCB Design](https://github.com/ndm736/ME433_2026/wiki/HW13)
     - **Assignment:**
-        * [HW14 - CAD and rapid prototyping](https://github.com/ndm736/ME433_2026/wiki/HW14)
+        * [HW14 - Force sensing, CAD, and RC Servo teardown](https://github.com/ndm736/ME433_2026/wiki/HW14)
+
+DON'T TRUST ANYTHING BELOW HERE
 
 14. **Tuesday 5/19/2026** 
     - **Due:**
-        * [HW14 - CAD and rapid prototyping](https://github.com/ndm736/ME433_2026/wiki/HW14)
+        * [HW14 - Force sensing, CAD, and RC Servo teardown](https://github.com/ndm736/ME433_2026/wiki/HW14)
     - **Assignment:**
         * [HW15 - Servo Design](https://github.com/ndm736/ME433_2026/wiki/HW15) 
 
