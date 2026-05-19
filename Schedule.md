@@ -86,13 +86,13 @@ _(Subject to change)_
     - **Assignment:**
         * [HW14 - Force sensing, CAD, and RC Servo teardown](https://github.com/ndm736/ME433_2026/wiki/HW14)
 
-DON'T TRUST ANYTHING BELOW HERE
-
 14. **Tuesday 5/19/2026** 
     - **Due:**
         * [HW14 - Force sensing, CAD, and RC Servo teardown](https://github.com/ndm736/ME433_2026/wiki/HW14)
     - **Assignment:**
         * [HW15 - Servo Design](https://github.com/ndm736/ME433_2026/wiki/HW15) 
+
+DON'T TRUST ANYTHING BELOW HERE
 
 15. **Thursday 5/21/2026** 
     - **Due:**
