@@ -92,34 +92,32 @@ _(Subject to change)_
     - **Assignment:**
         * [HW15 - Servo Design](https://github.com/ndm736/ME433_2026/wiki/HW15) 
 
-DON'T TRUST ANYTHING BELOW HERE
-
 15. **Thursday 5/21/2026** 
     - **Due:**
         * [HW15 - Servo Design](https://github.com/ndm736/ME433_2026/wiki/HW15) 
     - **Assignment:**
-        * [HW16 - I2C Encoder](https://github.com/ndm736/ME433_2026/wiki/HW16) 
+        * Office hours and catch up
+
+DON'T TRUST ANYTHING BELOW HERE
 
 16. **Tuesday 5/26/2026** 
-    - **Due:**
-        * [HW16 - Break](https://github.com/ndm736/ME433_2026/wiki/HW16) 
     - **Assignment:**
-        * [HW17 - Haptic Controller](https://github.com/ndm736/ME433_2026/wiki/HW17) 
+        * [HW16 - Haptic Controller](https://github.com/ndm736/ME433_2026/wiki/HW16) 
 
 17. **Thursday 5/28/2026** 
     - **Due:**
-        * [HW17 - Haptic Controller](https://github.com/ndm736/ME433_2026/wiki/HW17) 
+        * [HW16 - Haptic Controller](https://github.com/ndm736/ME433_2026/wiki/HW16) 
     - **Assignment:**
-        * [HW18 - Python Graphics](https://github.com/ndm736/ME433_2026/wiki/HW18) 
+        * [HW17 - Python Graphics](https://github.com/ndm736/ME433_2026/wiki/HW17) 
 
 18. **Tuesday 6/2/2026** 
     - **Due:**
-        * [HW18 - Python Graphics](https://github.com/ndm736/ME433_2026/wiki/HW18) 
+        * [HW17 - Python Graphics](https://github.com/ndm736/ME433_2026/wiki/HW17) 
     - **Assignment:**
-        * [HW19 - Haptic Paddle](https://github.com/ndm736/ME433_2026/wiki/HW19) 
+        * [HW18 - Haptic Paddle](https://github.com/ndm736/ME433_2026/wiki/HW18) 
 
 19. **Thursday 6/4/2026** 
     - **Assignment:**
-        * [HW19 - Haptic Paddle](https://github.com/ndm736/ME433_2026/wiki/HW19)
+        * [HW18 - Haptic Paddle](https://github.com/ndm736/ME433_2026/wiki/HW18)
 
 **Git content and Canvas demo videos are due by Wednesday, June 10, at 5pm.**  
