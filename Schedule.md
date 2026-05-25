@@ -98,11 +98,11 @@ _(Subject to change)_
     - **Assignment:**
         * Office hours and catch up
 
-DON'T TRUST ANYTHING BELOW HERE
-
 16. **Tuesday 5/26/2026** 
     - **Assignment:**
         * [HW16 - Haptic Controller](https://github.com/ndm736/ME433_2026/wiki/HW16) 
+
+DON'T TRUST ANYTHING BELOW HERE
 
 17. **Thursday 5/28/2026** 
     - **Due:**
